@@ -1,1 +1,1 @@
-This section will be dedicated to demonstrating how Flooddrake can be used with Firedrake-mlmc (available at https://github.com/firedrakeproject/firedrake-mlmc) to solve uncertainty quantification shallow water problems using multilevel Monte Carlo.
+This section will be dedicated to demonstrating how **Flooddrake** can be used with **Firedrake-mlmc** (available at https://github.com/firedrakeproject/firedrake-mlmc) to solve uncertainty quantification shallow water problems using multilevel Monte Carlo.
