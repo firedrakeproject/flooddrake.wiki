@@ -34,7 +34,7 @@ Then, the following commands initialize a 2D dam break problem, by setting up a 
 
 A few things to note from this is that `state.w` represents the state vector with a modified water depth that allowed `g` to be the free-surface depth. Basically, `state.w.sub(0)` represents `(g.sub(0) - bed.sub(0))` truncated at `0` (to avoid negative water depth). `source` represents the source term in the shallow water equations (e.g. rainfall) and is just a `Function` of the depth `FunctionSpace`.
 
-Now we can integrate the problem over the time interval `[0, 1]`. We set the maximum time-step to `0.1` and save the final state vector as `final_w`.
+Now we can integrate the problem over the time interval `[0, 0.75]`. We set the maximum time-step to `0.1` and save the final state vector as `final_w`.
 
     # timestep
     solution = Timestepper(V, state.bed, source, MaxTimestep=0.1)
@@ -42,4 +42,10 @@ Now we can integrate the problem over the time interval `[0, 1]`. We set the max
     t_visualisation = 0.1
     solution.stepper(0, 0.75, state.w, t_visualisation)
 
-`t_visualisation` is an argument describing at which time points we would like the free-surface depth to be written to the `h.pvd` file created by **Flooddrake**. Visualising
+`t_visualisation` is an argument describing at which time points we would like the free-surface depth to be written to the `h.pvd` file created by **Flooddrake**. One can define boundary conditions and use them as an argument in the `Timestepper` class. See `help(BoundaryConditions)` for more information.
+
+Visualising the second to last frame in `h.pvd` (at time `0.7`) we get:
+
+
+file:///home/alsgregory/Documents/RA/flooddrake_demos/2d_swe_end_profile.png
+
