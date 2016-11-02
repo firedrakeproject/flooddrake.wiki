@@ -46,6 +46,4 @@ Now we can integrate the problem over the time interval `[0, 0.75]`. We set the 
 
 Visualising the second to last frame in `h.pvd` (at time `0.7`) we get:
 
-
-file:///home/alsgregory/Documents/RA/flooddrake_demos/2d_swe_end_profile.png
-
+![Dam Break Problem in Flooddrake](https://github.com/alsgregory/plots/blob/master/flooddrake/2d_swe_end_profile.png)
