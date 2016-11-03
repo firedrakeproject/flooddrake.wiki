@@ -2,4 +2,13 @@
 
 This wiki is a guide to the use of **Flooddrake**, containing some demonstrations and shows how to combine it with **Firedrake-mlmc** to conduct some multilevel Monte Carlo uncertainty quantification simulations on shallow water problems.
 
+Some Youtube links to examples of Flooddrake in action are below.
+
+[![Firedrake simulation of flood plain inbetween two rivers](http://img.youtube.com/vi/5KvjIZEoEQs/0.jpg)](http://www.youtube.com/watch?v=5KvjIZEoEQs "Firedrake simulation of flood plain inbetween two rivers")
+
+
+[![Firedrake simulation of flooding land](http://img.youtube.com/vi/GKcTeUbGaik/0.jpg)](http://www.youtube.com/watch?v=GKcTeUbGaik "Firedrake simulation of flooding land")
+
+
+
 
