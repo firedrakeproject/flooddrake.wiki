@@ -1,6 +1,6 @@
-# **Welcome to Flooddrake!**
+# **Welcome to Flooddrake, part of a Maths Foresees Feasibility Study!**
 
-This wiki is a guide to the use of **Flooddrake**, containing some demonstrations and shows how to combine it with **Firedrake-mlmc** to conduct some multilevel Monte Carlo uncertainty quantification simulations on shallow water problems.
+This wiki is a guide to the use of **Flooddrake**, containing some demonstrations and shows how to combine it with **Firedrake-mlmc** to conduct some multilevel Monte Carlo uncertainty quantification simulations on shallow water problems. This package was designed as part of a Maths Foresees feasibility study, granted to Alastair Gregory and Colin Cotter from Imperial College London, aimed at applying multilevel Monte Carlo to flood forecasting.
 
 ## Youtube: Flooddrake in action
 
