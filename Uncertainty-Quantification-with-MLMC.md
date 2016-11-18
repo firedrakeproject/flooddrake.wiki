@@ -15,13 +15,8 @@ A standard Monte Carlo simulation of this model could be carried out to approxim
 
 ![Complexity scaling of flooding problem](https://github.com/alsgregory/plots/blob/master/flooddrake/complexity_scaling_flooding_problem.png)
 
-Thus we consider the use of the multilevel Monte Carlo method to reduce the computational complexity of this uncertainty quantification. This uses a hierarchy of ensembles containing realisations of the flooding system using different spatio-temporal resolutions. We use a hierarchy of 4 levels of resolution, with grid sizes of 12x12, 24x24, 48x48 and 96x96 cells. To create this mesh hierarchy (requires the use of **Firedrake-mlmc** and **Firedrake**) use the following commands:
+Thus we consider the use of the multilevel Monte Carlo method to reduce the computational complexity of this uncertainty quantification. This uses a hierarchy of ensembles containing realisations of the flooding system using different spatio-temporal resolutions. We use a hierarchy of 4 levels of resolution, with grid sizes of 12x12, 24x24, 48x48 and 96x96 cells. Suppose we desire the mean free-surface depth field of this system at the end of the time interval. Using **Firedrake-mlmc** (documentation on how to carry out uncertainty quantification problems can be seen at https://github.com/firedrakeproject/firedrake-mlmc) one can investigate the computational cost benefits of estimating this quantity with a multilevel Monte Carlo approximation of a given accuracy with respect to a standard Monte Carlo approximation.
 
-
-    mesh = SquareMesh(50, 50, 12) 
-    mesh_hierarchy = MeshHierarchy(mesh, 3)
-
-
-![Asymptotic decay of sample statistics for state in flooding problem](https://github.com/alsgregory/plots/blob/master/flooddrake/asymptotic_stats_2d_flood_plain.png)
+The below figure shows the speed-up of estimating the mean field of this flooding system with increasing accuracy (norm of the Root-Mean-Square-Error away from an extremely accurate gold-standard Monte Carlo estimate) against the standard Monte Carlo estimator. For increasing accuracy, past that shown on this figure, when the computational cost scaling is at it's highest rate (past some overheads shown for low resolutions in the previous figure) we should expect to see greater speed-ups.
 
 ![Multilevel Monte Carlo speed up for estimating statistics for state in flooding problem](https://github.com/alsgregory/plots/blob/master/flooddrake/mlmc_speed_up_2d_flood_plain.png)
