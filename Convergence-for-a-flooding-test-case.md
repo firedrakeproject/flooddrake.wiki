@@ -1,0 +1,1 @@
+We now show the linear convergence of the Flooddrake model to the Ritter test case described in Ern et al. (2007).
